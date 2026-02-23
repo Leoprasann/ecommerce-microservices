@@ -1,0 +1,5 @@
+package com.userService.dto;
+
+public class LoginRequest {
+
+}

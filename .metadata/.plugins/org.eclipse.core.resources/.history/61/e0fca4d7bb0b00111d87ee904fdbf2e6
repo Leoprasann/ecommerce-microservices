@@ -1,0 +1,5 @@
+package com.userService.entity;
+
+public class User {
+
+}

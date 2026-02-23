@@ -1,0 +1,5 @@
+package com.userService.config;
+
+public class SecurityConfig {
+
+}
