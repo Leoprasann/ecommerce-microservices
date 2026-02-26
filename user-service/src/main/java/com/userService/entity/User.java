@@ -1,7 +1,6 @@
 package com.userService.entity;
 
 import jakarta.persistence.*;
-import lombok.*;
 
 
 @Entity
